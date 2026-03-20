@@ -1,0 +1,39 @@
+  body {
+            background-color: #f5f7fb;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+        .navbar-custom {
+            background-color: #f5f7fb;
+            border-bottom: 1px solid #e2e5ec;
+        }
+        .main-content {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+        .btn-consultar {
+            background: #2563eb;
+            border: none;
+            padding: 16px 60px;
+            border-radius: 999px;
+            font-size: 18px;
+            font-weight: 600;
+            color: #fff;
+            box-shadow: 0 14px 30px rgba(37, 99, 235, 0.35);
+        }
+        .btn-consultar:hover {
+            background: #1d4ed8;
+        }
+        .subtitle {
+            margin-top: 16px;
+            color: #6b7280;
+        }
+        footer {
+            padding: 16px 0 24px;
+            color: #6b7280;
+            font-size: 14px;
+        }

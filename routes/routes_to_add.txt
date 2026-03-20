@@ -1,0 +1,4 @@
+Add this to routes/web.php:
+
+Route::get('/verificador', [NitTokenController::class, 'create'])->name('verificador.create');
+Route::post('/verificador', [NitTokenController::class, 'store'])->name('verificador.store');
